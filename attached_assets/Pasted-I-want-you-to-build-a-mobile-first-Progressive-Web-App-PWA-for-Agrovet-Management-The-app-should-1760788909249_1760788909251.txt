@@ -1,0 +1,157 @@
+I want you to build a mobile-first Progressive Web App (PWA) for Agrovet Management.
+
+The app should be built using Next.js, TailwindCSS, shadcn/ui, and Supabase for backend data and authentication.
+It will run inside Replit and be deployable as a standalone web app that users can install on their phones (like a mobile app).
+
+🎯 App Purpose
+
+To help agrovet businesses manage inventory, sales, customers, and field follow-up.
+It should also track farmers who buy chicks, seeds, or other inputs and provide automated advisory timelines for them.
+
+⚙️ Core Requirements
+
+Build everything (UI + logic + Supabase integration) inside Replit.
+
+🧱 Tech Stack
+
+Frontend: Next.js + TailwindCSS + shadcn/ui
+
+Backend: Supabase (auth + database + storage)
+
+Deployment: Replit Web + PWA setup
+
+📱 Key Modules & Screens
+
+Login / Signup
+
+Email/password authentication (Supabase Auth).
+
+Simple, branded login page.
+
+Dashboard (Home)
+
+Cards for: Today’s Sales, Inventory Levels, Customers, and Follow-up Tasks.
+
+Quick links to Sales, Inventory, and Reports.
+
+Sales Module
+
+Start new sale.
+
+Search and add products (with auto price and quantity).
+
+Record payment type (Cash, Credit, Mpesa).
+
+Generate and display receipt.
+
+Inventory Module
+
+List of products (name, stock, unit, price, expiry date).
+
+Add new product.
+
+Edit / delete / restock items.
+
+Auto update after sales.
+
+Customers Module
+
+List all customers (name, phone, farm location, balance).
+
+View individual profile (purchase history, credit, follow-up dates).
+
+Add notes or reminders for advisory visits.
+
+Advisory / Extension Tracking
+
+For specific customers (like poultry or seed buyers), auto-calculate advisory timelines (e.g., vaccination or fertilizer schedules).
+
+Send or show reminders on dashboard for follow-up.
+
+Reports
+
+Daily / Weekly / Monthly summaries for:
+
+Sales totals
+
+Stock value
+
+Profit estimation
+
+Top customers and products
+
+Settings
+
+Business info (name, logo, address)
+
+Logout button
+
+🗄️ Supabase Database Tables
+
+Create and connect the following tables in Supabase:
+
+products → id, name, category, unit, stock, price, expiry_date
+
+sales → id, date, total, payment_method, customer_id
+
+sale_items → id, sale_id, product_id, quantity, subtotal
+
+customers → id, name, phone, location, enterprise_type, balance, notes
+
+advisories → id, customer_id, product_id, schedule_date, advisory_type, status
+
+expenses → id, date, description, amount, category
+
+💻 Functionality
+
+Add / Edit / Delete records for all modules
+
+Auto update stock after sales
+
+Auto generate advisory reminders based on sale date + product type
+
+Realtime updates via Supabase Realtime API
+
+Responsive mobile UI with bottom nav bar (Dashboard | Sales | Inventory | Customers | Reports)
+
+🎨 UI & Design
+
+Mobile-first layout (fits any screen width below 500px)
+
+White background, green accent (#22c55e), minimal icons, and rounded cards
+
+Use shadcn/ui components (cards, tabs, modals, forms)
+
+Clean dashboard cards and smooth page transitions (optional use of Framer Motion)
+
+📦 PWA Setup
+
+Include manifest.json
+
+Add a service worker for offline caching
+
+Enable “Add to Home Screen” functionality
+
+🧩 Deliverables
+
+Full working Next.js project in Replit
+
+All modules connected to Supabase
+
+Ready to deploy as PWA
+
+Mobile-first responsive UI
+
+Focus on clarity, responsiveness, and logical data workflows.
+
+✅ Summary of what this prompt does:
+
+Builds frontend and backend in Replit (no need for Lovable).
+
+Uses Supabase for storage, auth, and realtime sync.
+
+Automatically creates all modules (Inventory, Sales, Customers, Reports, Advisory).
+
+Includes PWA setup for mobile installation.
+
+Mobile-first with a clean, professional design.
