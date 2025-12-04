@@ -15,7 +15,7 @@ localPort = 5000
 externalPort = 80
 
 [[ports]]
-localPort = 37243
+localPort = 45325
 externalPort = 3000
 
 [env]
@@ -41,3 +41,12 @@ author = "agent"
 task = "shell.exec"
 args = "npm run dev"
 waitForPort = 5000
+
+[agent]
+expertMode = true
+
+[userenv]
+
+[userenv.shared]
+VITE_SUPABASE_URL = "https://fpudxjalqxjbzxtedpmd.supabase.co"
+VITE_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZwdWR4amFscXhqYnp4dGVkcG1kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQ4NjUxNzgsImV4cCI6MjA4MDQ0MTE3OH0.BAV2fN69t-f9jMiEtAAc69wfaCldMsELhBIwJ-9h_-Q"
